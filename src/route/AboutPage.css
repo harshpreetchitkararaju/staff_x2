@@ -1,0 +1,12 @@
+.center-page {
+  display: flex;                
+  flex-direction: column;       
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 0;                
+  color: green;
+  background-color: lightgreen;
+  min-height: 80vh;
+  text-emphasis-color: red;
+}
